@@ -1,2 +1,1 @@
-# Fiio-Snowsky-Echo-Mini-Bash-Utilities
-Bash Utilities for various operations for the Fiio Snowsky Echo Mini
+/home/goergeb/Documents/Obsidian/Proiecte 💻/FiiO Snowsky Echo Mini Bash Utilities/FiiO Snowsky Echo Mini Bash Utilities.md
