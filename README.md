@@ -17,8 +17,9 @@ rsync <source> <destination>
 
 You can also pass the `--verbose` flag to see the progress/what the order the files are transfered.
 
-**! Using this method will crash the device if the software version is lower thatn v3.2.0**, the crash happens when opening the _Media Library_ menu and going to the _All Songs_ section.
+**! Using this method will crash the device if the software version is lower than v3.2.0**, the crash happens when opening the _Media Library_ menu and going to the _All Songs_ section.
 To install the latest software go [here](https://forum.fiio.com/note/showNoteContent.do?id=202501210934383987154&tid=17).
+
 **Warning**: Update at your own risk, I'm not liable in case you brick your device!
 
 ## Splitting Audiobooks
