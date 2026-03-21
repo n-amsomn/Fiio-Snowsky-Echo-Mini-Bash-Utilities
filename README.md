@@ -7,7 +7,7 @@ Current Software version of my Snowsky: **v3.2.0**
 
 ## Copying files
 
-I've noticed that the Snowsky, at least on the the latest version at the moment of writing this file (21 April 2026), displays the files in the **File Browser** in the order they have been uploaded. This wouldn't necessarily be a problem for most users but I use my Snowsky to listen to AudioBooks and for that matter I have to split the book into smaller sections because this thing doesn't remember where you left off; pair that with the absolute pain it is to rewind/fast-forward results in a not so pleasurable experience.
+I've noticed that the Snowsky, at least on the the latest version at the moment of writing this file (21 March 2026), displays the files in the **File Browser** in the order they have been uploaded. This wouldn't necessarily be a problem for most users but I use my Snowsky to listen to AudioBooks and for that matter I have to split the book into smaller sections because this thing doesn't remember where you left off; pair that with the absolute pain it is to rewind/fast-forward results in a not so pleasurable experience.
 
 How I split the AudioBooks I will cover in the next subtitle. To actually have the files displayed in their actual title order I use rsync, which copyies the files alphabetically and sequentially to my SD card.
 
