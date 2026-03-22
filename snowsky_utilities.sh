@@ -31,16 +31,21 @@ audiobook_splitter () {
 	fi
 	echo "Selected file to be split: ${selected_audiobook}"
 	while true; do
-		read -rp "Choose segment length in seconds (Default=600, q to go back): " segment_length
-		if [[ ${segment_length} =~ ^[0-9]+$ ]]; then
-			break
-		elif [[ ${segment_length} == "q" || ${segment_length} == "Q" ]]; then
-			echo "Quitting..."
-			return
-		else
-			echo "Not a number, retry..."	
-		fi
-	done
+    		read -rp "Choose segment length in seconds (Default=600, q to go back): " segment_length
+    
+    		if [[ ${segment_length} == "q" || ${segment_length} == "Q" ]]; then
+        		echo "Quitting..."
+        		return
+    		fi
+
+    		segment_length=${segment_length:-600}
+    
+    		if [[ ${segment_length} =~ ^[0-9]+$ ]]; then
+        		break
+    		else
+        		echo "Not a number, retry..."
+    		fi
+	done	
 	ffmpeg -i "${selected_audiobook}" -f segment -segment_time "${segment_length}" -c copy Part_%03d.mp3 2> /dev/null || echo "Failed to split, is it an audio file?"
 }
 
