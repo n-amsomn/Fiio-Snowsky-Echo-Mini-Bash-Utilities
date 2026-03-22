@@ -45,8 +45,10 @@ audiobook_splitter () {
     		else
         		echo "Not a number, retry..."
     		fi
-	done	
-	ffmpeg -i "${selected_audiobook}" -f segment -segment_time "${segment_length}" -c copy Part_%03d.mp3 2> /dev/null || echo "Failed to split, is it an audio file?"
+	done
+	file_prefix="$(echo "${selected_audiobook}" | awk -F "." '{print $2}')"
+	echo "${file_prefix}"	
+	ffmpeg -i "${selected_audiobook}" -f segment -segment_time "${segment_length}" -c copy "Part_%03d.${file_prefix}" 2> /dev/null || echo "Failed to split, is it an audio file?"
 }
 
 while true; do
